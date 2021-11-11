@@ -1,0 +1,1 @@
+All code belongs to OscarKelk and ASkiingRock. Under no circumstances may you use this code to plot the demise of the human race.
