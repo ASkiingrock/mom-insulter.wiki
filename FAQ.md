@@ -1,5 +1,5 @@
 FAQ
-Code licence
+_Code licence_
 
 This highly intelligent code is licenced under CC BY-NC-ND 4.0, we hope you understand that such prestigious code is valuable.
 
