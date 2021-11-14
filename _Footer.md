@@ -1,1 +1,1 @@
-All code belongs to OscarKelk and ASkiingRock. Under no circumstances may you use this code to plot the demise of the human race.
+All code belongs to OscarKelk and ASkiingRock. Under no circumstances may you use this code to plot the demise of the human race. - it would be too easy and not worth it.
